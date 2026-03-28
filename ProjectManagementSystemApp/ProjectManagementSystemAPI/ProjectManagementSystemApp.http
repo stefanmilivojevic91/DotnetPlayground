@@ -1,0 +1,6 @@
+@BankingAppDDDemoAPI_HostAddress = http://localhost:5019
+
+GET {{BankingAppDDDemoAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
